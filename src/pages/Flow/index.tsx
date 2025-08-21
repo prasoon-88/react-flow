@@ -102,7 +102,7 @@ const NodesPanel = ({
 }: NodesPanelProps) => {
 	return (
 		<div className={styles['nodes-panel']}>
-			{!!activeNode ? (
+			{activeNode?.type == NODES_MAP['text-node'] ? (
 				<NodeEditor
 					activeNode={activeNode}
 					setNodes={setNodes}
@@ -161,7 +161,7 @@ const FlowPage = () => {
 			id: `${Date.now()}`,
 			type,
 			position,
-			data: { label: `${type} node` },
+			data: { text: 'message' },
 		}
 		setNodes((nds) => nds.concat(newNode))
 	}, [])

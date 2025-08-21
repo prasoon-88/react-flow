@@ -1,0 +1,23 @@
+.text-node {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0px 16px rgba(0, 0, 0, .2);
+    font-family: 'Inter', sans-serif;
+    width: 220px;
+    overflow: hidden;
+  
+    &-header {
+      background: #b2f5ea; // light teal
+      color: #1a202c;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 6px 10px;
+      border-bottom: 1px solid #dcdcdc;
+    }
+  
+    &-body {
+      padding: 12px;
+      font-size: 13px;
+      color: #333;
+    }
+  }

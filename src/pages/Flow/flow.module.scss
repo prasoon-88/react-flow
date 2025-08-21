@@ -1,0 +1,72 @@
+.actions-bar{
+    height: 56px;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    border-bottom: 1px solid rgba(217, 217, 217, 0.763);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 0 24px;
+    background-color: rgba(0, 0, 0, 0.025);
+}
+
+.flow-container{
+    width: 100%;
+    height: calc(100dvh - 57px);
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+
+.nodes-panel{
+    flex: 1;
+    border-left: 1px solid rgba(217, 217, 217, 0.763);
+    
+    .nodes{
+        padding: 12px;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 8px;
+    }
+    
+    .node-editor{
+        .header{
+            text-align: center;
+            padding: 12px 24px;
+            border-bottom: 1px solid rgba(217, 217, 217, 0.763);
+            position: relative;
+
+            span{
+                font-size: 16px;
+                line-height: 24px;
+            }
+
+            .back-btn{
+                min-width: 32px;
+                min-height: 32px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 0;
+                position: absolute;
+                left: 12px;
+                top: 6px;
+            }
+        }
+
+        .content{
+            padding: 24px;
+            display: grid;
+            gap: 16px;
+            border-bottom: 1px solid rgba(217, 217, 217, 0.763);
+
+            .label{
+                font-size: 16px;
+                line-height: 24px;
+                font-weight: 500;
+                color: gray;
+            }
+        }
+    }
+}
